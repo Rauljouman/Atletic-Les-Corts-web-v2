@@ -1,6 +1,16 @@
 import { useEffect } from 'react'
 import { useLocation } from 'react-router-dom'
 
+import ClubHero from '../components/club/ClubHero'
+import ClubHistory from '../components/club/ClubHistory'
+import ClubTimeline from '../components/club/ClubTimeline'
+import ClubValues from '../components/club/ClubValues'
+import ClubObjectives from '../components/club/ClubObjectives'
+
+import FacilitiesSection from '../components/home/FacilitiesSection'
+import Sponsors from '../components/home/Sponsors'
+import JoinClubSection from '../components/home/JoinClubSection'
+
 export default function ClubPage() {
   const { hash } = useLocation()
 
@@ -13,18 +23,19 @@ export default function ClubPage() {
   }, [hash])
 
   return (
-    <div>
-      <section id="historia" className="min-h-[60vh] p-8">
-        <h1 className="text-4xl">Història del club</h1>
-      </section>
+    <>
+      <ClubHero />
+      <ClubHistory />
+      <ClubTimeline />
+      <ClubValues />
+      <ClubObjectives />
 
-      <section id="valors" className="min-h-[60vh] p-8">
-        <h2 className="text-4xl">Els nostres valors</h2>
-      </section>
+      <div id="installacions" className="scroll-mt-8">
+        <FacilitiesSection />
+      </div>
 
-      <section id="installacions" className="min-h-[60vh] p-8">
-        <h2 className="text-4xl">Instal·lacions</h2>
-      </section>
-    </div>
+      <Sponsors />
+      <JoinClubSection />
+    </>
   )
 }
