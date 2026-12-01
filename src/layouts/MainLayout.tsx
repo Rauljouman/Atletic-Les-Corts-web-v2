@@ -1,11 +1,10 @@
 import { Outlet } from 'react-router-dom'
+import Header from '../components/common/header/Header'
 
 export default function MainLayout() {
   return (
     <div className="flex min-h-screen flex-col">
-      <header>
-        Header
-      </header>
+      <Header />
 
       <main className="flex-1">
         <Outlet />
