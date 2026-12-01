@@ -8,6 +8,8 @@
   --color-surface: #FFFFFF;
   --color-muted: #64748B;
   --color-border: #EAEAEA;
+  --color-primary-soft: #FFF2E8;
+  --color-surface-alt: #F4F4F5;
 
   --font-heading: "Barlow Condensed", sans-serif;
   --font-body: "Roboto Flex Variable", sans-serif;
