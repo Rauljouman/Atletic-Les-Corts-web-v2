@@ -11,8 +11,4 @@ export const legalLinks = [
     label: 'Política de cookies',
     path: '/cookies',
   },
-  {
-    label: 'Termes i condicions',
-    path: '/termes-i-condicions',
-  },
 ]

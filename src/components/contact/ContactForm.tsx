@@ -3,6 +3,7 @@ import type { FormEvent } from 'react'
 import { Link } from 'react-router-dom'
 import { Send, Mail } from 'lucide-react'
 import { club } from '../../data/club'
+import ContactPrivacyNotice from './ContactPrivacyNotice'
 
 import type {
   ContactFormData,
@@ -334,6 +335,8 @@ export default function ContactForm() {
 
           </div>
         </div>
+
+        <ContactPrivacyNotice />
 
         {/* Privacitat */}
         <div>

@@ -1,4 +1,9 @@
-import { BrowserRouter, Routes, Route } from 'react-router-dom'
+import {
+  BrowserRouter,
+  Routes,
+  Route,
+  Navigate,
+} from 'react-router-dom'
 
 import MainLayout from '../layouts/MainLayout'
 import ScrollToTop from '../components/common/ScrollToTop'
@@ -12,7 +17,6 @@ import ContactPage from '../pages/ContactPage'
 import LegalNoticePage from '../pages/legal/LegalNoticePage'
 import PrivacyPolicyPage from '../pages/legal/PrivacyPolicyPage'
 import CookiePolicyPage from '../pages/legal/CookiePolicyPage'
-import TermsPage from '../pages/legal/TermsPage'
 
 export default function AppRouter() {
   return (
@@ -34,9 +38,11 @@ export default function AppRouter() {
           <Route path="avis-legal" element={<LegalNoticePage />} />
           <Route path="privacitat" element={<PrivacyPolicyPage />} />
           <Route path="cookies" element={<CookiePolicyPage />} />
+
+          {/* Redirecció de l'antiga pàgina */}
           <Route
             path="termes-i-condicions"
-            element={<TermsPage />}
+            element={<Navigate to="/avis-legal" replace />}
           />
 
         </Route>
